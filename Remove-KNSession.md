@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Remove-KNSession
 
 ## SYNOPSIS
@@ -56,7 +60,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ## NOTES
-General notes
 
 ## RELATED LINKS
 

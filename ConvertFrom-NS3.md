@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # ConvertFrom-NS3
 
 ## SYNOPSIS
@@ -47,7 +51,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ## NOTES
-General notes
 
 ## RELATED LINKS
 

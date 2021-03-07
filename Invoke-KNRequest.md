@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # Invoke-KNRequest
 
 ## SYNOPSIS
@@ -15,12 +19,19 @@ This is a prototype for any other requests exposed from module.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### ПРИМЕР 1
+```
+Invoke-KNRequest show/version
 ```
 
-{{ Add example description here }}
+Return a JSON response for 'show version' CLI command.
+
+### ПРИМЕР 2
+```
+Invoke-KNRequest 'firmware' -Ci -OutFile fw_backup.bin -Raw
+```
+
+Download firmware via deprecated XML Core Interface (ci).
 
 ## PARAMETERS
 

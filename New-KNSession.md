@@ -1,3 +1,7 @@
+---
+schema: 2.0.0
+---
+
 # New-KNSession
 
 ## SYNOPSIS
@@ -87,7 +91,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ### KNSession
 ## NOTES
-General notes
 
 ## RELATED LINKS
 
