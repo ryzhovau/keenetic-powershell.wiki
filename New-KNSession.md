@@ -1,14 +1,7 @@
----
-external help file: Keenetic-help.xml
-Module Name: Keenetic
-online version: https://github.com/ryzhovau/keenetic-powershell
-schema: 2.0.0
----
-
 # New-KNSession
 
 ## SYNOPSIS
-Authentificate on Keenetic device and save session parameters.
+Authentificate on Keenetic device and save session parameters
 
 ## SYNTAX
 
@@ -17,7 +10,7 @@ New-KNSession [[-Target] <Uri>] [-Credential] <PSCredential> [-AsDefaultSession]
 ```
 
 ## DESCRIPTION
-Process auth challenge on given device and output result for use in future.
+Pass through auth challenge on given device and output result for future use.
 Please note about session expiration after few minutes of inactivity.
 
 ## EXAMPLES
@@ -40,7 +33,7 @@ Log onto Keenetic Router on default address 'http://my.keenetic.net' and return 
 
 ### -Target
 URL to connect, like 'http://192.168.0.1' or 'https://my.keenetic.pro'.
-Presumes 'http://my.keenetic.net' if omitted.
+Presumes 'http://my.keenetic.net' by default.
 
 ```yaml
 Type: Uri
@@ -55,7 +48,8 @@ Accept wildcard characters: False
 ```
 
 ### -Credential
-User name and password for target device
+User name and password for target device.
+User must have 'http' tag to interact with core interface.
 
 ```yaml
 Type: PSCredential

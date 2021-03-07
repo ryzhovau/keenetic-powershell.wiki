@@ -1,10 +1,3 @@
----
-external help file: Keenetic-help.xml
-Module Name: Keenetic
-online version: https://github.com/ryzhovau/keenetic-powershell
-schema: 2.0.0
----
-
 # Remove-KNSession
 
 ## SYNOPSIS
@@ -17,7 +10,7 @@ Remove-KNSession [[-Session] <KNSession>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Log out and destroy session variable for default session
+Log out from router (and destroy session variable for default session).
 
 ## EXAMPLES
 
@@ -34,7 +27,8 @@ User defined session variable $Keenetic_Giga still remains available.
 Remove-KNSession
 ```
 
-Log out from device and remove default session
+Log out from device and remove default session.
+Command-let will raise an exception if default session is not defined.
 
 ## PARAMETERS
 
