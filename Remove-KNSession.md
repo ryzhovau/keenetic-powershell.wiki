@@ -1,7 +1,3 @@
----
-schema: 2.0.0
----
-
 # Remove-KNSession
 
 ## SYNOPSIS
@@ -32,7 +28,7 @@ Remove-KNSession
 ```
 
 Log out from device and remove default session.
-Command-let will raise an exception if default session is not defined.
+Function will raise an exception if default session is not defined.
 
 ## PARAMETERS
 

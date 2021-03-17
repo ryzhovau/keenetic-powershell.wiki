@@ -1,4 +1,4 @@
-# ConvertFrom--NS3
+# ConvertFrom-NS3
 
 ## SYNOPSIS
 Decode NS3 password string

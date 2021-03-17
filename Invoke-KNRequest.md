@@ -1,7 +1,3 @@
----
-schema: 2.0.0
----
-
 # Invoke-KNRequest
 
 ## SYNOPSIS
@@ -10,7 +6,7 @@ POST/GET/DELETE requests to Keenetic REST API
 ## SYNTAX
 
 ```
-Invoke-KNRequest [-Ci] [-Method <String>] [-PostBody <String>] [[-URL] <String>] [-OutFile <String>] [-Raw]
+Invoke-KNRequest [-Ci] [-Method <String>] [[-URL] <String>] [[-Body] <String>] [-OutFile <String>] [-Raw]
  [-Headers <IDictionary>] [-Session <KNSession>] [<CommonParameters>]
 ```
 
@@ -21,10 +17,10 @@ This is a prototype for any other requests exposed from module.
 
 ### ПРИМЕР 1
 ```
-Invoke-KNRequest show/version
+Invoke-KNRequest show/version -Session $Session
 ```
 
-Return a JSON response for 'show version' CLI command.
+Return a JSON response from 'show version' CLI command in active $session.
 
 ### ПРИМЕР 2
 ```
@@ -32,6 +28,7 @@ Invoke-KNRequest 'firmware' -Ci -OutFile fw_backup.bin -Raw
 ```
 
 Download firmware via deprecated XML Core Interface (ci).
+Function will raise an exception if default session is not defined.
 
 ## PARAMETERS
 
@@ -68,22 +65,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -PostBody
-POST request body.
-Optional for 'rci', mandatory for 'ci'.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -URL
 URL, i.e.
 'show/version'
@@ -95,6 +76,22 @@ Aliases:
 
 Required: False
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Body
+POST request body.
+Optional for 'rci', mandatory for 'ci'.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
