@@ -1,7 +1,3 @@
----
-schema: 2.0.0
----
-
 # ConvertFrom-NS3
 
 ## SYNOPSIS
@@ -15,7 +11,7 @@ ConvertFrom-NS3 [-NS3String] <String> [<CommonParameters>]
 
 ## DESCRIPTION
 Retrive plain text password from NDM Secure v3 (NS3) string.
-Get PPP/WPA password from config and pass it to this cmdlet.
+Get PPP/WPA password from config and pass it to this function.
 
 ## EXAMPLES
 
